@@ -1,0 +1,61 @@
+1-ffc-turbine-potsdam.webp  ->  1. FFC Turbine Potsdam
+al-hilal.webp  ->  Al Hilal
+arsenal.webp  ->  Arsenal
+athletic-club.webp  ->  Athletic Club
+atletico-de-madrid.webp  ->  Atlético de Madrid
+bay-fc.webp  ->  Bay FC
+bayern-munich.webp  ->  Bayern Munich
+benfica.webp  ->  Benfica
+chelsea.webp  ->  Chelsea
+chicago-red-stars.webp  ->  Chicago Red Stars
+chicago-stars.webp  ->  Chicago Stars
+club-america.webp  ->  Club América
+colo-colo.webp  ->  Colo-Colo
+eintracht-frankfurt.webp  ->  Eintracht Frankfurt
+espanyol.webp  ->  Espanyol
+essen.webp  ->  Essen
+famalicao.webp  ->  Famalicão
+fc-barcelona.webp  ->  FC Barcelona
+friburgo.webp  ->  Friburgo
+fundacion-albacete.webp  ->  Fundación Albacete
+gotham.webp  ->  Gotham
+hoffenheim.webp  ->  Hoffenheim
+independiente-medellin.webp  ->  Independiente Medellín
+inter-milan.webp  ->  Inter Milan
+juventus.webp  ->  Juventus
+kolbotn-il.webp  ->  Kolbotn IL
+levante-ud.webp  ->  Levante UD
+liverpool.webp  ->  Liverpool
+london-city.webp  ->  London City
+lsk-kvinner.webp  ->  LSK Kvinner
+madrid-cff.webp  ->  Madrid CFF
+manchester-city.webp  ->  Manchester City
+manchester-united.webp  ->  Manchester United
+melbourne-city.webp  ->  Melbourne City
+meppen.webp  ->  Meppen
+north-carolina-courage.webp  ->  North Carolina Courage
+ol-lyonnes.webp  ->  OL Lyonnes
+ol-reign.webp  ->  OL Reign
+olympique-lyonnais.webp  ->  Olympique Lyonnais
+portland-thorns.webp  ->  Portland Thorns
+psg.webp  ->  PSG
+psv.webp  ->  PSV
+real-betis.webp  ->  Real Betis
+real-madrid.webp  ->  Real Madrid
+real-sociedad.webp  ->  Real Sociedad
+santa-teresa.webp  ->  Santa Teresa
+sc-heerenveen.webp  ->  SC Heerenveen
+sevilla.webp  ->  Sevilla
+sky-blue.webp  ->  Sky Blue
+sporting-de-huelva.webp  ->  Sporting de Huelva
+sporting-portugal.webp  ->  Sporting Portugal
+st-polten.webp  ->  St. Pölten
+stabaek-if.webp  ->  Stabæk IF
+stade-briochin.webp  ->  Stade Briochin
+toluca.webp  ->  Toluca
+tyreso-ff.webp  ->  Tyresö FF
+valencia.webp  ->  Valencia
+washington-spirit.webp  ->  Washington Spirit
+wolfsburgo.webp  ->  Wolfsburgo
+wuhan-jianghan-university.webp  ->  Wuhan Jianghan University
+young-boys.webp  ->  Young Boys
